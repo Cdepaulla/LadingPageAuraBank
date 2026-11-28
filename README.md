@@ -4,6 +4,8 @@ Landing page de um **banco digital fictício**, feita para portfólio: do design
 
 **Ver online:** https://aura-bank-landing.vercel.app
 
+**Design no Figma:** https://www.figma.com/design/T2ZyfRfNqQ7JdnOfBgP9B2/Untitled?node-id=0-1
+
 > Projeto fictício. A Aura Bank não é uma instituição financeira real.
 
 ## Destaques
